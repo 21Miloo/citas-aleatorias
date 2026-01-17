@@ -1,0 +1,65 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Layout general */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(images/biblioteca.jpg) no-repeat center / cover;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+}
+
+/* Contenedor principal */
+.contenedor {
+    background-color: #ffffff;
+    border: 5px solid #000;
+    border-radius: 30px;
+    padding: 30px 20px;
+    width: 80vw;
+    max-width: 600px;
+    min-height: 450px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenido interno */
+.contenedor-interno {
+    width: 80%;
+}
+
+/* Título */
+#titulo {
+    font-family: 'Courgette', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+/* Cita */
+#cita {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Autor */
+#autor {
+    font-family: 'Courgette', cursive;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+}
+
+/* Botón */
+#boton-cambiar-cita {
+    width: 180px;
+    height: 50px;
+    font-size: 1.2rem;
+}
